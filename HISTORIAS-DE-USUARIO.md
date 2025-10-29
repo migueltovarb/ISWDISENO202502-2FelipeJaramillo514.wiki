@@ -9,7 +9,8 @@
 | **Para:** Mantener actualizada la base de datos de alumnos matriculados |
 | **Criterios de aceptación:** |
 | - Permite ingresar nombres, apellidos, documento, programa y semestre.<br>- Valida duplicados.<br>- Confirma el registro exitoso. |
-| **🖼 Mockup:** <br>![Mockup HU-01](mockups/HU-01.png) |
+| **🖼 Mockup:** 
+![](https://github.com/migueltovarb/ISWDISENO202502-2FelipeJaramillo514/blob/main/mockups/hu1.png) |
 
 ---
 
@@ -20,7 +21,8 @@
 | **Para:** Asignar correctamente cada curso y facilitar la gestión de calificaciones |
 | **Criterios de aceptación:** |
 | - Permite asociar un docente a una o varias materias.<br>- Verifica que no se repitan asignaciones. |
-| **🖼 Mockup:** <br>![Mockup HU-02](mockups/HU-02.png) |
+| **🖼 Mockup:** 
+![](https://github.com/migueltovarb/ISWDISENO202502-2FelipeJaramillo514/blob/main/mockups/hu2.png) |
 
 ---
 
@@ -31,7 +33,8 @@
 | **Para:** Llevar el control de notas de forma organizada y precisa |
 | **Criterios de aceptación:** |
 | - Permite ingresar notas parciales y definitivas.<br>- Valida el rango (0.0 a 5.0).<br>- Confirma antes de guardar. |
-| **🖼 Mockup:** <br>![Mockup HU-03](mockups/HU-03.png) |
+| **🖼 Mockup:** 
+![](https://github.com/migueltovarb/ISWDISENO202502-2FelipeJaramillo514/blob/main/mockups/hu3.png)|
 
 ---
 
@@ -42,7 +45,8 @@
 | **Para:** Corregir errores o cambios en evaluaciones |
 | **Criterios de aceptación:** |
 | - Solo el docente asignado puede editar.<br>- Se registra el historial de cambios. |
-| **🖼 Mockup:** <br>![Mockup HU-04](mockups/HU-04.png) |
+| **🖼 Mockup:** 
+![](https://github.com/migueltovarb/ISWDISENO202502-2FelipeJaramillo514/blob/main/mockups/hu4.png) |
 
 ---
 
@@ -53,7 +57,8 @@
 | **Para:** Mantener actualizada la oferta académica |
 | **Criterios de aceptación:** |
 | - CRUD completo.<br>- Valida nombres únicos y créditos. |
-| **🖼 Mockup:** <br>![Mockup HU-05](mockups/HU-05.png) |
+| **🖼 Mockup:** 
+![](https://github.com/migueltovarb/ISWDISENO202502-2FelipeJaramillo514/blob/main/mockups/hu5.png) |
 
 ---
 
@@ -64,7 +69,8 @@
 | **Para:** Conocer mi rendimiento académico |
 | **Criterios de aceptación:** |
 | - Muestra notas por materia.<br>- Calcula promedio del semestre. |
-| **🖼 Mockup:** <br>![Mockup HU-06](mockups/HU-06.png) |
+| **🖼 Mockup:** 
+![](https://github.com/migueltovarb/ISWDISENO202502-2FelipeJaramillo514/blob/main/mockups/hu6.png)|
 
 ---
 
@@ -75,7 +81,8 @@
 | **Para:** Tener un respaldo oficial de mis calificaciones |
 | **Criterios de aceptación:** |
 | - Genera PDF con logo institucional.<br>- Incluye semestre, materias y notas. |
-| **🖼 Mockup:** <br>![Mockup HU-07](mockups/HU-07.png) |
+| **🖼 Mockup:** 
+![](https://github.com/migueltovarb/ISWDISENO202502-2FelipeJaramillo514/blob/main/mockups/hu7.png)|
 
 ---
 
@@ -86,7 +93,8 @@
 | **Para:** Restablecer mi acceso en caso de olvido |
 | **Criterios de aceptación:** |
 | - Envía enlace de recuperación.<br>- Valida el token temporal. |
-| **🖼 Mockup:** <br>![Mockup HU-08](mockups/HU-08.png) |
+| **🖼 Mockup:** 
+![](https://github.com/migueltovarb/ISWDISENO202502-2FelipeJaramillo514/blob/main/mockups/hu8.png) |
 
 ---
 
@@ -97,7 +105,8 @@
 | **Para:** Acceder a las funcionalidades según mi rol |
 | **Criterios de aceptación:** |
 | - Valida usuario y contraseña.<br>- Redirige al panel correspondiente. |
-| **🖼 Mockup:** <br>![Mockup HU-09](mockups/HU-09.png) |
+| **🖼 Mockup:** 
+![](https://github.com/migueltovarb/ISWDISENO202502-2FelipeJaramillo514/blob/main/mockups/hu9.png)|
 
 ---
 
@@ -108,7 +117,8 @@
 | **Para:** Tomar decisiones sobre la gestión académica |
 | **Criterios de aceptación:** |
 | - Muestra número de estudiantes, docentes y asignaturas activas.<br>- Permite acceso rápido a módulos. |
-| **🖼 Mockup:** <br>![Mockup HU-10](mockups/HU-10.png) |
+| **🖼 Mockup:** 
+![]()|
 
 ---
 
