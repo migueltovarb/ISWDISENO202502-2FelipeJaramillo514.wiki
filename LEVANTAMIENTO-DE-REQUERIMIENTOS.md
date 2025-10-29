@@ -1,4 +1,5 @@
-# REQUERIMIENTOS FUNCIONALES
+# requerimientos Funcionales
+
 | **ID** | **Requerimiento Funcional (RF)** | **Descripción** |
 |:--:|:--|:--|
 | **RF01** | **Gestión de Usuarios (Administrador, Docente y Estudiante)** | El sistema deberá permitir el registro, autenticación y gestión de distintos roles de usuario (Administrador, Docente y Estudiante), garantizando que cada uno tenga permisos específicos. El Administrador podrá crear y eliminar usuarios, mientras que los Docentes y Estudiantes solo podrán modificar su información personal básica. |
@@ -19,7 +20,7 @@
 
 ---
 
-#  Requerimientos No Funcionales (RNF)
+#  Requerimientos No Funcionales 
 
 | **ID** | **Nombre** | **Descripción detallada** |
 |:--|:--|:--|
