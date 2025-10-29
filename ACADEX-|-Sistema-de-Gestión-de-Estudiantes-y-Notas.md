@@ -1,5 +1,5 @@
 #  Requerimientos Funcionales  
-**Sistema de Gestión de Estudiantes y Notas**
+
 
 | **ID** | **Requerimiento Funcional (RF)** | **Descripción** |
 |:--:|:--|:--|
