@@ -129,7 +129,8 @@
 | **Para:** Agilizar la localización de registros |
 | **Criterios de aceptación:** |
 | - Muestra resultados parciales mientras se escribe.<br>- Permite filtros combinados. |
-| **🖼 Mockup:** <br>![Mockup HU-11](mockups/HU-11.png) |
+| **🖼 Mockup:** 
+![]()|
 
 # Historia de Usuario HU-12
 
@@ -140,7 +141,8 @@
 | **Para:** Controlar los permisos de acceso a las funcionalidades |
 | **Criterios de aceptación:** |
 | - Solo el administrador puede modificar roles.<br>- Cambios reflejados en el login. |
-| **🖼 Mockup:** <br>![Mockup HU-12](mockups/HU-12.png) |
+| **🖼 Mockup:** 
+![]()|
 
 # Historia de Usuario HU-13
 
@@ -151,7 +153,8 @@
 | **Para:** Tener una visión global de mi progreso académico |
 | **Criterios de aceptación:** |
 | - Muestra todas las materias cursadas por semestre.<br>- Permite exportar en PDF. |
-| **🖼 Mockup:** <br>![Mockup HU-13](mockups/HU-13.png) |
+| **🖼 Mockup:** 
+![]()|
 
 # Historia de Usuario HU-14
 
@@ -162,7 +165,8 @@
 | **Para:** Facilitar la revisión y exportación de resultados |
 | **Criterios de aceptación:** |
 | - Permite seleccionar curso o semestre.<br>- Filtra dinámicamente los resultados. |
-| **🖼 Mockup:** <br>![Mockup HU-14](mockups/HU-14.png) |
+| **🖼 Mockup:** 
+![]()|
 
 # Historia de Usuario HU-15
 
@@ -173,6 +177,7 @@
 | **Para:** Mantenerme informado de actualizaciones o resultados |
 | **Criterios de aceptación:** |
 | - Notifica cambios en notas, asignaturas o credenciales.<br>- Muestra alertas dentro del panel. |
-| **🖼 Mockup:** <br>![Mockup HU-15](mockups/HU-15.png) |
+| **🖼 Mockup:** 
+![]()|
 
 ---
