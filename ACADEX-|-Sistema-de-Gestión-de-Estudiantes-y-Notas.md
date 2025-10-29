@@ -48,9 +48,7 @@
 | **RNF-15** | **Accesibilidad** | La interfaz debe cumplir criterios básicos de accesibilidad (uso de etiquetas ARIA, contraste de colores adecuado, soporte para teclado). |
 | **RNF-16** | **Auditabilidad** | Debe existir un log de actividad que permita verificar el historial de operaciones realizadas por cada usuario administrador o docente. |
 | **RNF-17** | **Recuperación ante fallos** | En caso de error o caída del sistema, este debe poder reiniciarse conservando los datos almacenados antes del evento. |
-| **RNF-18** | **Internacionalización (i18n)** | El sistema debe estar preparado para soportar varios idiomas en el futuro, separando textos visibles del código principal. |
-| **RNF-19** | **Documentación técnica** | El sistema debe contar con una guía técnica que describa la arquitectura, dependencias y procedimientos de despliegue. |
-| **RNF-20** | **Eficiencia del almacenamiento** | Los datos deben almacenarse optimizando el uso de espacio en la base de datos, evitando redundancias mediante colecciones bien normalizadas en MongoDB. |
+| **RNF-18** | **Eficiencia del almacenamiento** | Los datos deben almacenarse optimizando el uso de espacio en la base de datos, evitando redundancias mediante colecciones bien normalizadas en MongoDB. |
 
 
 
