@@ -1,4 +1,4 @@
-# Historias de Usuario (HU)
+# Historia de Usuario HU-01
 
 ---
 
@@ -12,7 +12,7 @@
 | **🖼 Mockup:** 
 ![](https://github.com/migueltovarb/ISWDISENO202502-2FelipeJaramillo514/blob/main/mockups/hu1.png) |
 
----
+# Historia de Usuario HU-02
 
 | **HU-02 - Registro de docentes** |
 |----------------------------------|
@@ -24,7 +24,7 @@
 | **🖼 Mockup:** 
 ![](https://github.com/migueltovarb/ISWDISENO202502-2FelipeJaramillo514/blob/main/mockups/hu2.png) |
 
----
+# Historia de Usuario HU-03
 
 | **HU-03 - Registro de calificaciones** |
 |----------------------------------------|
@@ -36,7 +36,7 @@
 | **🖼 Mockup:** 
 ![](https://github.com/migueltovarb/ISWDISENO202502-2FelipeJaramillo514/blob/main/mockups/hu3.png)|
 
----
+# Historia de Usuario HU-04
 
 | **HU-04 - Modificación de notas** |
 |-----------------------------------|
@@ -48,7 +48,7 @@
 | **🖼 Mockup:** 
 ![](https://github.com/migueltovarb/ISWDISENO202502-2FelipeJaramillo514/blob/main/mockups/hu4.png) |
 
----
+# Historia de Usuario HU-05
 
 | **HU-05 - Gestión de asignaturas** |
 |------------------------------------|
@@ -60,7 +60,7 @@
 | **🖼 Mockup:** 
 ![](https://github.com/migueltovarb/ISWDISENO202502-2FelipeJaramillo514/blob/main/mockups/hu5.png) |
 
----
+# Historia de Usuario HU-06
 
 | **HU-06 - Consulta de notas (estudiante)** |
 |--------------------------------------------|
@@ -72,7 +72,7 @@
 | **🖼 Mockup:** 
 ![](https://github.com/migueltovarb/ISWDISENO202502-2FelipeJaramillo514/blob/main/mockups/hu6.png)|
 
----
+# Historia de Usuario HU-07
 
 | **HU-07 - Reporte en PDF** |
 |-----------------------------|
@@ -84,7 +84,7 @@
 | **🖼 Mockup:** 
 ![](https://github.com/migueltovarb/ISWDISENO202502-2FelipeJaramillo514/blob/main/mockups/hu7.png)|
 
----
+# Historia de Usuario HU-08
 
 | **HU-08 - Recuperación de contraseña** |
 |----------------------------------------|
@@ -96,7 +96,7 @@
 | **🖼 Mockup:** 
 ![](https://github.com/migueltovarb/ISWDISENO202502-2FelipeJaramillo514/blob/main/mockups/hu8.png) |
 
----
+# Historia de Usuario HU-09
 
 | **HU-09 - Login de usuario** |
 |-------------------------------|
@@ -108,7 +108,7 @@
 | **🖼 Mockup:** 
 ![](https://github.com/migueltovarb/ISWDISENO202502-2FelipeJaramillo514/blob/main/mockups/hu9.png)|
 
----
+# Historia de Usuario HU-10
 
 | **HU-10 - Panel administrativo** |
 |----------------------------------|
@@ -120,7 +120,7 @@
 | **🖼 Mockup:** 
 ![]()|
 
----
+# Historia de Usuario HU-11
 
 | **HU-11 - Búsqueda avanzada de estudiantes** |
 |----------------------------------------------|
@@ -131,7 +131,7 @@
 | - Muestra resultados parciales mientras se escribe.<br>- Permite filtros combinados. |
 | **🖼 Mockup:** <br>![Mockup HU-11](mockups/HU-11.png) |
 
----
+# Historia de Usuario HU-12
 
 | **HU-12 - Gestión de roles de usuario** |
 |-----------------------------------------|
@@ -142,7 +142,7 @@
 | - Solo el administrador puede modificar roles.<br>- Cambios reflejados en el login. |
 | **🖼 Mockup:** <br>![Mockup HU-12](mockups/HU-12.png) |
 
----
+# Historia de Usuario HU-13
 
 | **HU-13 - Historial académico del estudiante** |
 |------------------------------------------------|
@@ -153,7 +153,7 @@
 | - Muestra todas las materias cursadas por semestre.<br>- Permite exportar en PDF. |
 | **🖼 Mockup:** <br>![Mockup HU-13](mockups/HU-13.png) |
 
----
+# Historia de Usuario HU-14
 
 | **HU-14 - Filtrado de notas por curso o semestre** |
 |----------------------------------------------------|
@@ -164,7 +164,7 @@
 | - Permite seleccionar curso o semestre.<br>- Filtra dinámicamente los resultados. |
 | **🖼 Mockup:** <br>![Mockup HU-14](mockups/HU-14.png) |
 
----
+# Historia de Usuario HU-15
 
 | **HU-15 - Notificaciones internas** |
 |-------------------------------------|
