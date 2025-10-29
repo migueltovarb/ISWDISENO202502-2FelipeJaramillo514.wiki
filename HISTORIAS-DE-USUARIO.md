@@ -1,4 +1,4 @@
-# 🧠 Historias de Usuario (HU)
+# Historias de Usuario (HU)
 
 ---
 
