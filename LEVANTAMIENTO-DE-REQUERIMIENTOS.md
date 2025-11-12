@@ -1,4 +1,4 @@
-# requerimientos Funcionales
+# Requerimientos Funcionales
 
 | **ID** | **Requerimiento Funcional (RF)** | **Descripción** |
 |:--:|:--|:--|
