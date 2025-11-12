@@ -1,6 +1,4 @@
 
----
-
 ### ID: EC01 | Calidad: Disponibilidad | Versión: 1.0
 | **Fuente** | Usuario o sistema externo |
 |-------------|---------------------------|
@@ -13,171 +11,188 @@
 ---
 
 ### ID: EC02 | Calidad: Rendimiento | Versión: 1.0
-| **Fuente** | Usuario autenticado. |
-| **Estímulo** | Solicitud de consulta de notas o carga de estudiantes. |
+| **Fuente** | Usuario autenticado |
+|-------------|--------------------|
+| **Estímulo** | Solicitud de consulta de notas o carga de datos. |
 | **Artefacto** | API principal y base de datos. |
-| **Ambiente** | Carga normal de usuarios concurrentes. |
-| **Respuesta** | El sistema responde en menos de 3 segundos. |
-| **Medida de Respuesta** | Tiempo promedio de respuesta ≤ 3s en 95% de las solicitudes. |
+| **Ambiente** | Operación normal con carga promedio. |
+| **Respuesta** | El sistema procesa la solicitud y muestra resultados en menos de 3 segundos. |
+| **Medida de Respuesta** | Tiempo de respuesta ≤ 3 segundos en el 95% de las operaciones. |
 
 ---
 
 ### ID: EC03 | Calidad: Escalabilidad | Versión: 1.0
-| **Fuente** | Desarrollador o administrador del sistema. |
-| **Estímulo** | Integración de un nuevo módulo o funcionalidad. |
-| **Artefacto** | Código fuente y estructura de datos. |
-| **Ambiente** | Sistema en producción o entorno de pruebas. |
-| **Respuesta** | El sistema incorpora la nueva función sin afectar la estabilidad. |
-| **Medida de Respuesta** | 0 errores de regresión tras actualización. |
+| **Fuente** | Desarrollador o administrador del sistema |
+|-------------|-------------------------------------------|
+| **Estímulo** | Solicitud de agregar un nuevo módulo funcional. |
+| **Artefacto** | Código fuente y estructura de base de datos. |
+| **Ambiente** | Entorno de pruebas o producción estable. |
+| **Respuesta** | La nueva funcionalidad se integra sin afectar la estabilidad o rendimiento. |
+| **Medida de Respuesta** | 0 errores de regresión tras la integración. |
 
 ---
 
 ### ID: EC04 | Calidad: Mantenibilidad | Versión: 1.0
-| **Fuente** | Equipo de desarrollo. |
-| **Estímulo** | Solicitud de corrección o mejora del código. |
+| **Fuente** | Equipo de desarrollo |
+|-------------|----------------------|
+| **Estímulo** | Solicitud de corrección o actualización del código. |
 | **Artefacto** | Repositorio del código fuente. |
 | **Ambiente** | Desarrollo o mantenimiento planificado. |
-| **Respuesta** | El cambio se realiza sin afectar módulos relacionados. |
-| **Medida de Respuesta** | Tiempo medio de corrección ≤ 1 hora por módulo. |
+| **Respuesta** | El cambio se implementa sin generar errores en otros módulos. |
+| **Medida de Respuesta** | Tiempo promedio de corrección ≤ 1 hora por módulo. |
 
 ---
 
 ### ID: EC05 | Calidad: Seguridad | Versión: 1.0
-| **Fuente** | Usuario o atacante potencial. |
-| **Estímulo** | Intento de autenticación o acceso a datos sensibles. |
+| **Fuente** | Usuario o atacante potencial |
+|-------------|------------------------------|
+| **Estímulo** | Intento de autenticación o acceso a información sensible. |
 | **Artefacto** | Módulo de login y base de datos. |
-| **Ambiente** | Operación normal con autenticación activa. |
-| **Respuesta** | Se valida la identidad del usuario y las contraseñas se cifran. |
-| **Medida de Respuesta** | 100% de contraseñas cifradas y 0 accesos no autorizados. |
+| **Ambiente** | Operación normal con usuarios registrados. |
+| **Respuesta** | El sistema valida credenciales, cifra contraseñas y bloquea accesos no autorizados. |
+| **Medida de Respuesta** | 100% de contraseñas cifradas y 0 accesos no autorizados detectados. |
 
 ---
 
-### ID: EC06 | Calidad: Integridad de datos | Versión: 1.0
-| **Fuente** | Usuario o proceso interno. |
+### ID: EC06 | Calidad: Integridad de los datos | Versión: 1.0
+| **Fuente** | Usuario o proceso interno |
+|-------------|---------------------------|
 | **Estímulo** | Intento de modificar o eliminar registros. |
 | **Artefacto** | Base de datos MongoDB. |
 | **Ambiente** | Operación normal. |
 | **Respuesta** | Se valida la consistencia antes de ejecutar la operación. |
-| **Medida de Respuesta** | 0 registros inconsistentes detectados tras operación. |
+| **Medida de Respuesta** | 0 registros inconsistentes tras pruebas de modificación. |
 
 ---
 
 ### ID: EC07 | Calidad: Usabilidad | Versión: 1.0
-| **Fuente** | Usuario final. |
-| **Estímulo** | Navegación por la interfaz principal. |
+| **Fuente** | Usuario final |
+|-------------|---------------|
+| **Estímulo** | Navegación por el sistema o ejecución de tareas comunes. |
 | **Artefacto** | Interfaz de usuario (frontend). |
 | **Ambiente** | Sesión de uso normal. |
-| **Respuesta** | El usuario realiza tareas sin requerir soporte adicional. |
+| **Respuesta** | El usuario realiza acciones sin requerir asistencia adicional. |
 | **Medida de Respuesta** | ≥ 85% de satisfacción en pruebas de usabilidad. |
 
 ---
 
 ### ID: EC08 | Calidad: Compatibilidad | Versión: 1.0
-| **Fuente** | Usuario final. |
+| **Fuente** | Usuario final |
+|-------------|---------------|
 | **Estímulo** | Acceso al sistema desde diferentes navegadores. |
-| **Artefacto** | Frontend y motor de renderizado. |
-| **Ambiente** | Chrome, Firefox y Edge. |
-| **Respuesta** | El sistema se visualiza y funciona correctamente en todos los navegadores. |
-| **Medida de Respuesta** | 100% de compatibilidad comprobada en navegadores modernos. |
+| **Artefacto** | Interfaz web y motor de renderizado. |
+| **Ambiente** | Chrome, Edge y Firefox en versiones actuales. |
+| **Respuesta** | El sistema se visualiza y ejecuta correctamente en todos los navegadores. |
+| **Medida de Respuesta** | 100% de compatibilidad confirmada en navegadores modernos. |
 
 ---
 
 ### ID: EC09 | Calidad: Portabilidad | Versión: 1.0
-| **Fuente** | Administrador del sistema. |
+| **Fuente** | Administrador del sistema |
+|-------------|---------------------------|
 | **Estímulo** | Despliegue del sistema en nuevo entorno. |
-| **Artefacto** | Contenedores y scripts de despliegue. |
-| **Ambiente** | Entornos local, servidor institucional y nube. |
-| **Respuesta** | El sistema se ejecuta correctamente con mínima configuración adicional. |
-| **Medida de Respuesta** | Instalación exitosa en ≥ 3 entornos distintos. |
+| **Artefacto** | Contenedores o scripts de instalación. |
+| **Ambiente** | Local, servidor institucional o nube. |
+| **Respuesta** | El sistema se despliega con mínima configuración adicional. |
+| **Medida de Respuesta** | Instalación exitosa en al menos 3 entornos diferentes. |
 
 ---
 
 ### ID: EC10 | Calidad: Confiabilidad | Versión: 1.0
-| **Fuente** | Usuario autenticado. |
-| **Estímulo** | Interrupción o falla inesperada del sistema. |
-| **Artefacto** | Servidor de aplicación y base de datos. |
-| **Ambiente** | Ejecución en entorno de producción. |
-| **Respuesta** | Los datos se conservan tras el reinicio del sistema. |
+| **Fuente** | Usuario autenticado |
+|-------------|--------------------|
+| **Estímulo** | Falla o interrupción inesperada del sistema. |
+| **Artefacto** | Servidor y base de datos. |
+| **Ambiente** | Entorno de producción. |
+| **Respuesta** | El sistema recupera la operación sin pérdida de información. |
 | **Medida de Respuesta** | 0 pérdida de datos tras simulación de fallo. |
 
 ---
 
 ### ID: EC11 | Calidad: Trazabilidad | Versión: 1.0
-| **Fuente** | Usuario autenticado (docente o administrador). |
-| **Estímulo** | Realización de operación crítica (crear, actualizar o eliminar registro). |
-| **Artefacto** | Módulo de auditoría y logs. |
+| **Fuente** | Usuario autenticado (docente o administrador) |
+|-------------|-----------------------------------------------|
+| **Estímulo** | Ejecución de operación crítica (registro, actualización o eliminación). |
+| **Artefacto** | Módulo de auditoría. |
 | **Ambiente** | Operación normal. |
-| **Respuesta** | Se registra usuario, fecha y hora de la acción. |
-| **Medida de Respuesta** | 100% de operaciones críticas registradas. |
+| **Respuesta** | Se almacena registro de usuario, fecha y hora en cada acción. |
+| **Medida de Respuesta** | 100% de operaciones críticas registradas correctamente. |
 
 ---
 
 ### ID: EC12 | Calidad: Privacidad | Versión: 1.0
-| **Fuente** | Usuario o atacante externo. |
-| **Estímulo** | Intento de acceder a información personal sin autenticación. |
+| **Fuente** | Usuario no autenticado o atacante externo |
+|-------------|------------------------------------------|
+| **Estímulo** | Intento de acceder a datos personales sin autorización. |
 | **Artefacto** | Control de acceso y base de datos. |
 | **Ambiente** | Operación normal. |
-| **Respuesta** | Bloqueo del acceso y registro del intento no autorizado. |
+| **Respuesta** | Bloqueo inmediato del acceso y registro del intento. |
 | **Medida de Respuesta** | 0 accesos no autorizados confirmados. |
 
 ---
 
 ### ID: EC13 | Calidad: Interoperabilidad | Versión: 1.0
-| **Fuente** | Usuario o sistema externo. |
-| **Estímulo** | Solicitud de exportar datos en formatos estándar. |
+| **Fuente** | Usuario o sistema externo |
+|-------------|---------------------------|
+| **Estímulo** | Solicitud de exportar datos a otros formatos. |
 | **Artefacto** | Módulo de exportación. |
 | **Ambiente** | Operación normal. |
-| **Respuesta** | Se generan correctamente archivos CSV, JSON o PDF. |
-| **Medida de Respuesta** | 100% de archivos exportados sin errores. |
+| **Respuesta** | Se generan archivos CSV, JSON o PDF sin errores. |
+| **Medida de Respuesta** | 100% de exportaciones exitosas. |
 
 ---
 
 ### ID: EC14 | Calidad: Escalabilidad de datos | Versión: 1.0
-| **Fuente** | Usuario o proceso de carga masiva. |
-| **Estímulo** | Inserción o consulta de más de 50.000 registros. |
+| **Fuente** | Usuario o proceso de carga masiva |
+|-------------|----------------------------------|
+| **Estímulo** | Consulta o inserción de gran volumen de registros (≥ 50.000). |
 | **Artefacto** | Base de datos MongoDB. |
-| **Ambiente** | Operación con carga alta de datos. |
+| **Ambiente** | Carga alta controlada. |
 | **Respuesta** | El sistema mantiene rendimiento estable. |
-| **Medida de Respuesta** | Tiempo de respuesta ≤ 3s con 50.000 registros. |
+| **Medida de Respuesta** | Tiempo de respuesta ≤ 3 segundos. |
 
 ---
 
 ### ID: EC15 | Calidad: Accesibilidad | Versión: 1.0
-| **Fuente** | Usuario con discapacidad visual o motora. |
-| **Estímulo** | Navegación por el sistema utilizando teclado o lector de pantalla. |
+| **Fuente** | Usuario con discapacidad visual o motora |
+|-------------|------------------------------------------|
+| **Estímulo** | Navegación mediante teclado o lector de pantalla. |
 | **Artefacto** | Interfaz de usuario. |
 | **Ambiente** | Navegador compatible con tecnologías asistivas. |
-| **Respuesta** | La interfaz es navegable mediante teclado y etiquetas ARIA. |
-| **Medida de Respuesta** | Cumplimiento ≥ 90% de pautas WCAG 2.1 nivel AA. |
+| **Respuesta** | El sistema cumple con criterios de accesibilidad ARIA y WCAG. |
+| **Medida de Respuesta** | Cumplimiento ≥ 90% de pautas WCAG 2.1. |
 
 ---
 
 ### ID: EC16 | Calidad: Auditabilidad | Versión: 1.0
-| **Fuente** | Administrador del sistema. |
-| **Estímulo** | Revisión de logs o auditoría interna. |
-| **Artefacto** | Módulo de registros de actividad. |
+| **Fuente** | Administrador del sistema |
+|-------------|---------------------------|
+| **Estímulo** | Revisión de registros de actividad. |
+| **Artefacto** | Módulo de logs. |
 | **Ambiente** | Operación normal o revisión periódica. |
-| **Respuesta** | Se puede verificar el historial completo de operaciones. |
-| **Medida de Respuesta** | 100% de logs auditables y disponibles. |
+| **Respuesta** | Se accede al historial de operaciones sin alteraciones. |
+| **Medida de Respuesta** | 100% de registros auditables disponibles. |
 
 ---
 
 ### ID: EC17 | Calidad: Recuperación ante fallos | Versión: 1.0
-| **Fuente** | Sistema o administrador. |
-| **Estímulo** | Falla o caída inesperada del sistema. |
+| **Fuente** | Sistema o administrador |
+|-------------|------------------------|
+| **Estímulo** | Falla inesperada o caída del sistema. |
 | **Artefacto** | Servidor y base de datos. |
-| **Ambiente** | Condición de error o reinicio. |
-| **Respuesta** | El sistema se reinicia automáticamente conservando los datos previos. |
-| **Medida de Respuesta** | Tiempo de recuperación ≤ 5 minutos. |
+| **Ambiente** | Ejecución normal con backup activo. |
+| **Respuesta** | Reinicio automático del sistema conservando los datos. |
+| **Medida de Respuesta** | Tiempo máximo de recuperación ≤ 5 minutos. |
 
 ---
 
 ### ID: EC18 | Calidad: Eficiencia del almacenamiento | Versión: 1.0
-| **Fuente** | Administrador o desarrollador. |
-| **Estímulo** | Análisis de estructura y tamaño de la base de datos. |
-| **Artefacto** | Esquema de colecciones MongoDB. |
+| **Fuente** | Administrador o desarrollador |
+|-------------|-------------------------------|
+| **Estímulo** | Análisis de espacio y redundancia en la base de datos. |
+| **Artefacto** | Estructura de colecciones MongoDB. |
 | **Ambiente** | Operación normal. |
-| **Respuesta** | Los datos se almacenan sin redundancia, optimizando el espacio. |
-| **Medida de Respuesta** | Redundancia ≤ 5% en análisis de almacenamiento. |
+| **Respuesta** | Los datos se almacenan de forma normalizada sin redundancias innecesarias. |
+| **Medida de Respuesta** | Redundancia ≤ 5% en almacenamiento total. |
 
 ---
