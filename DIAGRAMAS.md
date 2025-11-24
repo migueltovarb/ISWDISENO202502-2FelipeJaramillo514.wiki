@@ -3,16 +3,16 @@
 
 # Diagrama de clases
 
-![](https://github.com/migueltovarb/ISWDISENO202502-2FelipeJaramillo514/blob/main/diagramas/clases.jpg)
+![](https://github.com/migueltovarb/ISWDISENO202502-2FelipeJaramillo514/blob/main/diagramas/plantuml-clases.png)
 
 # Diagrama de Contexto
-![](https://github.com/migueltovarb/ISWDISENO202502-2FelipeJaramillo514/blob/main/diagramas/contexto.png)
+![](https://github.com/migueltovarb/ISWDISENO202502-2FelipeJaramillo514/blob/main/diagramas/plantuml-contexto.png)
 
 # Diagrama de Componentes
-![](https://github.com/migueltovarb/ISWDISENO202502-2FelipeJaramillo514/blob/main/diagramas/componentes.jpg)
+![](https://github.com/migueltovarb/ISWDISENO202502-2FelipeJaramillo514/blob/main/diagramas/componentes.png)
 
 # Vista de desarrollo
-![](https://github.com/migueltovarb/ISWDISENO202502-2FelipeJaramillo514/blob/main/diagramas/desarrollo.png)
+![](https://github.com/migueltovarb/ISWDISENO202502-2FelipeJaramillo514/blob/main/diagramas/plantuml-desarrollo.png)
 
 # Vista de despliegue
-![](https://github.com/migueltovarb/ISWDISENO202502-2FelipeJaramillo514/blob/main/diagramas/despliegue.png)
+![](https://github.com/migueltovarb/ISWDISENO202502-2FelipeJaramillo514/blob/main/diagramas/plantuml-despliegue.png)
